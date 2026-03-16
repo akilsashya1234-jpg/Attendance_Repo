@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AttendenceManagement.Domain/AttendenceManagement.Domain.csproj" />
+  <Project Path="AttendenceManagement.Infrastructure/AttendenceManagement.Infrastructure.csproj" />
+  <Project Path="AttendenceManagement/AttendenceManagement.API.csproj" />
+  <Project Path="AttendenceManagementApplication/AttendenceManagement.Application.csproj" />
+</Solution>
